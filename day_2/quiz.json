@@ -1,0 +1,42 @@
+```json
+{
+  "quiz": [
+    {
+      "question": "What is the use of the context manager 'with' statement in Python?",
+      "options": {
+        "A": "To iterate over a list of items",
+        "B": "To handle exceptions in a block of code",
+        "C": "To open and close file handlers automatically",
+        "D": "To create a new thread in a program"
+      },
+      "correct": "C"
+    },
+    {
+      "question": "What is the purpose of the '@property' decorator in Python?",
+      "options": {
+        "A": "To create a new method in a class",
+        "B": "To decorate a function with arguments",
+        "C": "To make a method read-only",
+        "D": "To get the memory address of an object"
+      },
+      "correct": "C"
+    }
+  ]
+}
+```
+
+Output:
+
+1. What is the use of the context manager 'with' statement in Python?
+A. To iterate over a list of items
+B. To handle exceptions in a block of code
+C. To open and close file handlers automatically
+D. To create a new thread in a program
+Correct option: C
+
+2. What is the purpose of the '@property' decorator in Python?
+A. To create a new method in a class
+B. To decorate a function with arguments
+C. To make a method read-only
+D. To get the memory address of an object
+Correct option: C
